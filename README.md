@@ -1,0 +1,2 @@
+# Abschlussprojekt_Algorithmen_und_Datenstrukturen
+Leitstand einer Feststofflinie

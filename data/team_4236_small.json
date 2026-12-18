@@ -1,0 +1,30 @@
+{
+  "config": {
+    "1": {"team_number": "4236", "size": "small"}
+  },
+  "products": {
+    "1": {"product_id": "P1", "name": "Diclofenac 50", "material_id": "M1"},
+    "2": {"product_id": "P2", "name": "Cetirizine 10", "material_id": "M2"}
+  },
+  "stations": {
+    "1": {"station_id": "PRESS", "position": 1, "type": "press", "processing_time": 2, "cleaning_time": 5, "buffer_capacity": null},
+    "2": {"station_id": "METAL_DETECTOR", "position": null, "type": "metal_detector", "processing_time": 1, "cleaning_time": 1, "buffer_capacity": 3},
+    "3": {"station_id": "BLISTER", "position": null, "type": "blister", "processing_time": 1, "cleaning_time": 0, "buffer_capacity": 4},
+    "4": {"station_id": "CARTONER", "position": null, "type": "cartoner", "processing_time": 1, "cleaning_time": 0, "buffer_capacity": 3},
+    "5": {"station_id": "CHECKWEIGHER", "position": 3, "type": "checkweigher", "processing_time": 2, "cleaning_time": 0, "buffer_capacity": 4},
+    "6": {"station_id": "LABELER", "position": 2, "type": "labeler", "processing_time": 1, "cleaning_time": 0, "buffer_capacity": 4},
+    "7": {"station_id": "PALLETIZER", "position": 4, "type": "palletizer", "processing_time": 2, "cleaning_time": 0, "buffer_capacity": 2}
+  },
+  "raw_batches": {
+    "1": {"batch_no": "C0001", "material_id": "M2", "quantity": 25, "expiry_tick": 458},
+    "2": {"batch_no": "C0002", "material_id": "M2", "quantity": 3, "expiry_tick": 12},
+    "3": {"batch_no": "C0003", "material_id": "M2", "quantity": 4, "expiry_tick": 5},
+    "4": {"batch_no": "C0004", "material_id": "M1", "quantity": 4, "expiry_tick": 12},
+    "5": {"batch_no": "C0005", "material_id": "M1", "quantity": 20, "expiry_tick": 410}
+  },
+  "orders": {
+    "1": {"order_no": 1, "product_id": "P1", "quantity": 5, "arrival_tick": 1, "due_tick": 41},
+    "2": {"order_no": 2, "product_id": "P2", "quantity": 6, "arrival_tick": 6, "due_tick": 57},
+    "3": {"order_no": 3, "product_id": "P1", "quantity": 5, "arrival_tick": 20, "due_tick": 84}
+  }
+}
